@@ -118,7 +118,7 @@
     "miga": "Privacitat",
     "fecha": "Llista d'interessats · versió de novembre de 2026",
     "quienH": "Qui tracta les teves dades",
-    "quienP": "El responsable és <strong>TYREACTION, S.L.</strong>, titular de Stunt Drive School. Ens pots trucar o escriure per WhatsApp al <a href=\"tel:+34633063657\">633 06 36 57</a>.",
+    "quienP": "El responsable és <strong>TYREACTION, S.L.</strong>, titular de Stunt Drive School. Ens pots escriure a <a href=\"mailto:info.stuntdriveschool@gmail.com\">info.stuntdriveschool@gmail.com</a>, o trucar o escriure per WhatsApp al <a href=\"tel:+34633063657\">633 06 36 57</a>.",
     "datosH": "Quines dades recollim i per a què",
     "datosP": "Quan t'apuntes a la llista d'interessats desem el teu nom, el teu correu electrònic, el teu telèfon si ens el dones i els tipus de curs que t'interessen. Els fem servir només per avisar-te quan obrim noves dates o convocatòries dels nostres cursos. No els fem servir per a res més ni fem perfils.",
     "baseH": "Per què ho podem fer",
@@ -130,7 +130,7 @@
     "derechosH": "Els teus drets",
     "derechosP": "Ens pots demanar en qualsevol moment veure les teves dades, corregir-les, esborrar-les, limitar-ne l'ús, oposar-te que les fem servir o endur-te-les. N'hi ha prou que ens escriguis al correu de dalt indicant què vols. Si creus que no hem atès bé la teva petició, pots reclamar davant l'<a href=\"https://www.aepd.es/\" target=\"_blank\" rel=\"noopener\">Agencia Española de Protección de Datos</a>.",
     "bajaH": "Donar-te de baixa",
-    "bajaP": "Escriu-nos per WhatsApp o truca'ns al <a href=\"tel:+34633063657\">633 06 36 57</a> i et traurem de la llista."
+    "bajaP": "Escriu-nos a <a href=\"mailto:info.stuntdriveschool@gmail.com\">info.stuntdriveschool@gmail.com</a>, per WhatsApp o truca'ns al <a href=\"tel:+34633063657\">633 06 36 57</a> i et traurem de la llista."
   },
   "generado": {
     "_nota": "Textos fixos que escriu el panell (contenido.py).",

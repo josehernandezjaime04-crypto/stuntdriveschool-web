@@ -118,7 +118,7 @@
     "miga": "Privacidad",
     "fecha": "Lista de interesados · versión de noviembre de 2026",
     "quienH": "Quién trata tus datos",
-    "quienP": "El responsable es <strong>TYREACTION, S.L.</strong>, titular de Stunt Drive School. Puedes llamarnos o escribirnos por WhatsApp al <a href=\"tel:+34633063657\">633 06 36 57</a>.",
+    "quienP": "El responsable es <strong>TYREACTION, S.L.</strong>, titular de Stunt Drive School. Puedes escribirnos a <a href=\"mailto:info.stuntdriveschool@gmail.com\">info.stuntdriveschool@gmail.com</a>, o llamarnos o escribirnos por WhatsApp al <a href=\"tel:+34633063657\">633 06 36 57</a>.",
     "datosH": "Qué datos recogemos y para qué",
     "datosP": "Cuando te apuntas a la lista de interesados guardamos tu nombre, tu email, tu teléfono si nos lo das y los tipos de curso que te interesan. Los usamos solo para avisarte cuando abramos nuevas fechas o convocatorias de nuestros cursos. No los usamos para nada más ni hacemos perfiles.",
     "baseH": "Por qué podemos hacerlo",
@@ -130,7 +130,7 @@
     "derechosH": "Tus derechos",
     "derechosP": "Puedes pedirnos en cualquier momento ver tus datos, corregirlos, borrarlos, limitar su uso, oponerte a que los usemos o llevártelos. Basta con escribirnos al email de arriba indicando qué quieres. Si crees que no hemos atendido bien tu petición, puedes reclamar ante la <a href=\"https://www.aepd.es/\" target=\"_blank\" rel=\"noopener\">Agencia Española de Protección de Datos</a>.",
     "bajaH": "Darte de baja",
-    "bajaP": "Escríbenos por WhatsApp o llámanos al <a href=\"tel:+34633063657\">633 06 36 57</a> y te quitamos de la lista."
+    "bajaP": "Escríbenos a <a href=\"mailto:info.stuntdriveschool@gmail.com\">info.stuntdriveschool@gmail.com</a>, por WhatsApp o llámanos al <a href=\"tel:+34633063657\">633 06 36 57</a> y te quitamos de la lista."
   },
   "generado": {
     "_nota": "Textos fijos que escribe el panel (contenido.py) en los bloques de index.html y en cursos/*. Se traducen buscando el texto en castellano: si cambian en contenido.py, hay que cambiarlos aquí también.",

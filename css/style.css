@@ -185,6 +185,7 @@ em{font-style:normal;color:var(--red);}
 .contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);width:100%;margin-top:24px;}
 .contact-item{display:flex;flex-direction:column;gap:6px;padding:26px 18px;background:var(--panel);font-size:0.95rem;transition:background .25s ease;}
 .contact-item span{font-size:0.66rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--red);}
+.contact-item{min-width:0;overflow-wrap:anywhere;}
 .contact-item:hover{background:#1c1209;}
 
 /* ---------- Footer ---------- */
