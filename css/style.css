@@ -456,7 +456,7 @@ main section[id]{scroll-margin-top:72px;}
 
 /* ---------- Lista de interesados ---------- */
 .notify{display:grid;grid-template-columns:0.8fr 1.2fr;gap:48px;margin-top:20px;padding:40px;
-  background:var(--bg-alt);border:1px solid var(--line);border-radius:2px;scroll-margin-top:72px;}
+  background:#1e1d1c;border:1px solid var(--line);border-radius:2px;scroll-margin-top:72px;}
 .notify-text h3{font-size:clamp(2rem,3.4vw,2.8rem);margin-bottom:12px;}
 .notify-text p{color:var(--cream-dim);font-size:0.95rem;max-width:380px;}
 .notify-form{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px;}
