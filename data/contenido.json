@@ -4,16 +4,16 @@
     {
       "grupo": "genericos",
       "tipo": "Coche",
-      "nombre": "Nivel 2",
+      "nombre": "Nivel 1",
       "detalle": "",
-      "precio": 290
+      "precio": 280
     },
     {
       "grupo": "genericos",
       "tipo": "Coche",
-      "nombre": "Nivel 1",
+      "nombre": "Nivel 2",
       "detalle": "",
-      "precio": 280
+      "precio": 290
     },
     {
       "grupo": "genericos",
