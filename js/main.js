@@ -16,6 +16,12 @@
     s.onerror = () => html.classList.remove('i18n-cargando');
     document.head.appendChild(s);
   }
+  // Contador de visitas propio (servicio del minipc): sin cookies, solo manda la página que se abre.
+  try {
+    if (navigator.sendBeacon && !navigator.webdriver && /(^|\.)stuntdriveschool\.com$/.test(location.hostname)) {
+      navigator.sendBeacon('https://api.stuntdriveschool.com/visita', location.pathname.slice(0, 120));
+    }
+  } catch (e) { /* nada */ }
   // Texto en el idioma elegido (con el castellano de reserva si aún no hay diccionario)
   const t = (clave, def) => (window.SDSi18n && window.SDSi18n.t(clave)) || def;
   const idioma = () => (window.SDSi18n ? window.SDSi18n.idioma : 'es');

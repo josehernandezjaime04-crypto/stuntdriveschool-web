@@ -127,6 +127,8 @@
     "plazoP": "Until you ask us to remove you. When you do, we delete your data from the list.",
     "dondeH": "Where it is stored and who can see it",
     "dondeP": "The data is stored on our own encrypted server in Spain, with no public access. We don't sell it or share it with anyone. To protect the form from automated submissions we use Cloudflare, which processes your IP address for technical purposes to check that you're not a robot; it doesn't receive the rest of your data.",
+    "visitasH": "Visits to the website",
+    "visitasP": "We count how many times each page is opened to know how many people visit us. We don't use cookies or third-party tools: we only store the page and the day, never your IP address or anything that identifies you.",
     "derechosH": "Your rights",
     "derechosP": "You can ask us at any time to see your data, correct it, delete it, restrict its use, object to us using it or take it with you. Just write to us at the email above saying what you'd like. If you feel we haven't handled your request properly, you can file a complaint with the <a href=\"https://www.aepd.es/\" target=\"_blank\" rel=\"noopener\">Agencia Española de Protección de Datos</a> (Spanish Data Protection Agency).",
     "bajaH": "Unsubscribing",

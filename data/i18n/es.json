@@ -127,6 +127,8 @@
     "plazoP": "Hasta que nos pidas la baja. Cuando lo hagas, borramos tus datos de la lista.",
     "dondeH": "Dónde están y quién los ve",
     "dondeP": "Los datos se guardan en un servidor propio situado en España, cifrado y sin acceso público. No los vendemos ni los cedemos a nadie. Para proteger el formulario de envíos automáticos usamos Cloudflare, que procesa de forma técnica tu dirección IP para comprobar que no eres un robot; no recibe el resto de tus datos.",
+    "visitasH": "Visitas a la web",
+    "visitasP": "Contamos cuántas veces se abre cada página para saber cuánta gente nos visita. No usamos cookies ni herramientas de terceros: solo guardamos la página y el día, nunca tu dirección IP ni nada que te identifique.",
     "derechosH": "Tus derechos",
     "derechosP": "Puedes pedirnos en cualquier momento ver tus datos, corregirlos, borrarlos, limitar su uso, oponerte a que los usemos o llevártelos. Basta con escribirnos al email de arriba indicando qué quieres. Si crees que no hemos atendido bien tu petición, puedes reclamar ante la <a href=\"https://www.aepd.es/\" target=\"_blank\" rel=\"noopener\">Agencia Española de Protección de Datos</a>.",
     "bajaH": "Darte de baja",

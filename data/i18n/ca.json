@@ -127,6 +127,8 @@
     "plazoP": "Fins que ens demanis la baixa. Quan ho facis, esborrarem les teves dades de la llista.",
     "dondeH": "On són i qui les veu",
     "dondeP": "Les dades es guarden en un servidor propi situat a Espanya, xifrat i sense accés públic. No les venem ni les cedim a ningú. Per protegir el formulari d'enviaments automàtics fem servir Cloudflare, que tracta de manera tècnica la teva adreça IP per comprovar que no ets un robot; no rep la resta de les teves dades.",
+    "visitasH": "Visites a la web",
+    "visitasP": "Comptem quantes vegades s'obre cada pàgina per saber quanta gent ens visita. No fem servir galetes ni eines de tercers: només desem la pàgina i el dia, mai la teva adreça IP ni res que t'identifiqui.",
     "derechosH": "Els teus drets",
     "derechosP": "Ens pots demanar en qualsevol moment veure les teves dades, corregir-les, esborrar-les, limitar-ne l'ús, oposar-te que les fem servir o endur-te-les. N'hi ha prou que ens escriguis al correu de dalt indicant què vols. Si creus que no hem atès bé la teva petició, pots reclamar davant l'<a href=\"https://www.aepd.es/\" target=\"_blank\" rel=\"noopener\">Agencia Española de Protección de Datos</a>.",
     "bajaH": "Donar-te de baixa",
